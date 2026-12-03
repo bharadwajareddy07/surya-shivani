@@ -107,13 +107,13 @@ export function InvitationSection({ language, onShare, onOpenVideo }: Invitation
         </Reveal>
 
         <div className="invitation-actions">
-          <button className="button button--gold button--full" type="button" onClick={onShare} lang={language}>
-            <Share2 size={15} aria-hidden="true" />
-            {copy.shareWhatsapp}
-          </button>
           <button className="button button--ghost button--full" type="button" onClick={handleOpenVideo} lang={language}>
             <Play size={15} aria-hidden="true" />
             {language === "en" ? "Video invitation" : "వీడియో ఆహ్వానం"}
+          </button>
+          <button className="button button--gold button--full" type="button" onClick={onShare} lang={language}>
+            <Share2 size={15} aria-hidden="true" />
+            {copy.shareWhatsapp}
           </button>
           <a
             className="text-link text-link--light invitation-actions__calendar"
