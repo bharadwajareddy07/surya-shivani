@@ -1,0 +1,17 @@
+{"timestamp":"00:00:01.810","source":"Server","level":"LOG","message":""}
+{"timestamp":"00:00:23.549","source":"Browser","level":"INFO","message":"Download the React DevTools for a better development experience: https://react.dev/link/react-devtools"}
+{"timestamp":"00:10:34.280","source":"Server","level":"LOG","message":"✓ Compiled in 651ms"}
+{"timestamp":"00:10:36.410","source":"Server","level":"LOG","message":"✓ Compiled in 777ms"}
+{"timestamp":"00:10:38.575","source":"Server","level":"LOG","message":"✓ Compiled in 360ms"}
+{"timestamp":"00:10:41.822","source":"Server","level":"LOG","message":"✓ Compiled in 1303ms"}
+{"timestamp":"00:10:45.189","source":"Server","level":"LOG","message":"✓ Compiled in 1091ms"}
+{"timestamp":"00:12:26.366","source":"Browser","level":"INFO","message":"Download the React DevTools for a better development experience: https://react.dev/link/react-devtools"}
+{"timestamp":"00:24:38.288","source":"Browser","level":"INFO","message":"Download the React DevTools for a better development experience: https://react.dev/link/react-devtools"}
+{"timestamp":"00:31:12.869","source":"Server","level":"ERROR","message":"⨯ PageNotFoundError: Cannot find module for page: route not found /_not-found/page"}
+{"timestamp":"00:31:13.094","source":"Server","level":"LOG","message":"  Turbopack has seen frequent file updates and is waiting for the filesystem to settle (0.5s elapsed so far; last modified: \"\\\\\\\\?\\\\C:\\\\Users\\\\vsbha\\\\Craft2\\\\node_modules\\\\eslint-plugin-react-hooks\")."}
+{"timestamp":"00:31:15.887","source":"Server","level":"LOG","message":"○ Compiling /_error ..."}
+{"timestamp":"00:31:18.107","source":"Server","level":"ERROR","message":"⨯ PageNotFoundError: Cannot find module for page: route not found /_not-found/page"}
+{"timestamp":"00:31:18.154","source":"Server","level":"ERROR","message":"⨯ PageNotFoundError: Cannot find module for page: route not found /_not-found/page"}
+{"timestamp":"00:31:18.268","source":"Server","level":"ERROR","message":"⨯ PageNotFoundError: Cannot find module for page: route not found /_not-found/page"}
+{"timestamp":"00:31:18.941","source":"Browser","level":"ERROR","message":"Uncaught PageNotFoundError: Cannot find module for page: route not found /_not-found/page"}
+{"timestamp":"00:31:18.942","source":"Server","level":"ERROR","message":"[browser] \"\\u001b[31mUncaught PageNotFoundError: Cannot find module for page: route not found /_not-found/page\\u001b[39m\""}
