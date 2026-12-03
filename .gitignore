@@ -1,1 +1,13 @@
-node_modules
+node_modules/
+.next/
+out/
+dist/
+coverage/
+*.log
+*.tsbuildinfo
+.env*
+.DS_Store
+
+# Multi-megabyte source art used by scripts/optimize-images.mjs.
+# The optimised derivatives in public/images are committed instead.
+assets/source/*.png

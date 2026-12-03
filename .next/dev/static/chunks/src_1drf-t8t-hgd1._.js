@@ -1,4 +1,4 @@
-(()=>{"use strict";(globalThis["TURBOPACK"] || (globalThis["TURBOPACK"] = [])).push([typeof document === "object" ? document.currentScript : undefined,
+(globalThis["TURBOPACK"] || (globalThis["TURBOPACK"] = [])).push([typeof document === "object" ? document.currentScript : undefined,
 "[project]/src/components/bottom-nav.tsx [app-client] (ecmascript)", ((__turbopack_context__) => {
 "use strict";
 
@@ -723,7 +723,7 @@ function Hero({ language, initialCountdown, onSeeLive }) {
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
                                 className: "button button--live",
-                                href: "https://meet.google.com/mkj-kbfe-grg",
+                                href: "",
                                 target: "_blank",
                                 rel: "noopener noreferrer",
                                 onClick: onSeeLive,
@@ -850,21 +850,49 @@ __turbopack_context__.s([
     ()=>InvitationSection
 ]);
 var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/next/dist/compiled/react/jsx-dev-runtime.js [app-client] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/next/dist/compiled/react/index.js [app-client] (ecmascript)");
 var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$calendar$2d$plus$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__CalendarPlus$3e$__ = __turbopack_context__.i("[project]/node_modules/lucide-react/dist/esm/icons/calendar-plus.mjs [app-client] (ecmascript) <export default as CalendarPlus>");
 var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$flower$2d$2$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__Flower2$3e$__ = __turbopack_context__.i("[project]/node_modules/lucide-react/dist/esm/icons/flower-2.mjs [app-client] (ecmascript) <export default as Flower2>");
 var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$heart$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__Heart$3e$__ = __turbopack_context__.i("[project]/node_modules/lucide-react/dist/esm/icons/heart.mjs [app-client] (ecmascript) <export default as Heart>");
 var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$leaf$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__Leaf$3e$__ = __turbopack_context__.i("[project]/node_modules/lucide-react/dist/esm/icons/leaf.mjs [app-client] (ecmascript) <export default as Leaf>");
+var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$play$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__Play$3e$__ = __turbopack_context__.i("[project]/node_modules/lucide-react/dist/esm/icons/play.mjs [app-client] (ecmascript) <export default as Play>");
 var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$share$2d$2$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__Share2$3e$__ = __turbopack_context__.i("[project]/node_modules/lucide-react/dist/esm/icons/share-2.mjs [app-client] (ecmascript) <export default as Share2>");
 var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$sparkles$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__Sparkles$3e$__ = __turbopack_context__.i("[project]/node_modules/lucide-react/dist/esm/icons/sparkles.mjs [app-client] (ecmascript) <export default as Sparkles>");
+var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$x$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__X$3e$__ = __turbopack_context__.i("[project]/node_modules/lucide-react/dist/esm/icons/x.mjs [app-client] (ecmascript) <export default as X>");
 var __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$data$2f$wedding$2e$ts__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/src/data/wedding.ts [app-client] (ecmascript)");
 var __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$reveal$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/src/components/ui/reveal.tsx [app-client] (ecmascript)");
+;
+var _s = __turbopack_context__.k.signature();
 "use client";
 ;
 ;
 ;
 ;
-function InvitationSection({ language, onShare }) {
+const VIDEO_EMBED_URL = "https://www.youtube.com/embed/F5Jnng9C9so?autoplay=1&rel=0";
+function InvitationSection({ language, onShare, onOpenVideo }) {
+    _s();
     const copy = __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$data$2f$wedding$2e$ts__$5b$app$2d$client$5d$__$28$ecmascript$29$__["pageCopy"][language];
+    const [videoOpen, setVideoOpen] = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useState"])(false);
+    (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useEffect"])({
+        "InvitationSection.useEffect": ()=>{
+            if (!videoOpen) return;
+            const onKeyDown = {
+                "InvitationSection.useEffect.onKeyDown": (event)=>{
+                    if (event.key === "Escape") setVideoOpen(false);
+                }
+            }["InvitationSection.useEffect.onKeyDown"];
+            window.addEventListener("keydown", onKeyDown);
+            return ({
+                "InvitationSection.useEffect": ()=>window.removeEventListener("keydown", onKeyDown)
+            })["InvitationSection.useEffect"];
+        }
+    }["InvitationSection.useEffect"], [
+        videoOpen
+    ]);
+    const handleOpenVideo = ()=>{
+        onOpenVideo?.();
+        setVideoOpen(true);
+    };
     return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("section", {
         id: "invitation",
         className: "invitation-section section-pad",
@@ -874,12 +902,12 @@ function InvitationSection({ language, onShare }) {
                 "aria-hidden": "true",
                 children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$leaf$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__Leaf$3e$__["Leaf"], {}, void 0, false, {
                     fileName: "[project]/src/components/sections/invitation-section.tsx",
-                    lineNumber: 18,
+                    lineNumber: 37,
                     columnNumber: 9
                 }, this)
             }, void 0, false, {
                 fileName: "[project]/src/components/sections/invitation-section.tsx",
-                lineNumber: 17,
+                lineNumber: 36,
                 columnNumber: 7
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -887,12 +915,12 @@ function InvitationSection({ language, onShare }) {
                 "aria-hidden": "true",
                 children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$leaf$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__Leaf$3e$__["Leaf"], {}, void 0, false, {
                     fileName: "[project]/src/components/sections/invitation-section.tsx",
-                    lineNumber: 21,
+                    lineNumber: 40,
                     columnNumber: 9
                 }, this)
             }, void 0, false, {
                 fileName: "[project]/src/components/sections/invitation-section.tsx",
-                lineNumber: 20,
+                lineNumber: 39,
                 columnNumber: 7
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -912,7 +940,7 @@ function InvitationSection({ language, onShare }) {
                                             children: [
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {}, void 0, false, {
                                                     fileName: "[project]/src/components/sections/invitation-section.tsx",
-                                                    lineNumber: 29,
+                                                    lineNumber: 48,
                                                     columnNumber: 17
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$flower$2d$2$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__Flower2$3e$__["Flower2"], {
@@ -920,18 +948,18 @@ function InvitationSection({ language, onShare }) {
                                                     strokeWidth: 1.2
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/sections/invitation-section.tsx",
-                                                    lineNumber: 30,
+                                                    lineNumber: 49,
                                                     columnNumber: 17
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {}, void 0, false, {
                                                     fileName: "[project]/src/components/sections/invitation-section.tsx",
-                                                    lineNumber: 31,
+                                                    lineNumber: 50,
                                                     columnNumber: 17
                                                 }, this)
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/src/components/sections/invitation-section.tsx",
-                                            lineNumber: 28,
+                                            lineNumber: 47,
                                             columnNumber: 15
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -939,7 +967,7 @@ function InvitationSection({ language, onShare }) {
                                             children: copy.invitationEyebrow
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/sections/invitation-section.tsx",
-                                            lineNumber: 33,
+                                            lineNumber: 52,
                                             columnNumber: 15
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -948,7 +976,7 @@ function InvitationSection({ language, onShare }) {
                                             children: "శ్రీరస్తు శుభమస్తు"
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/sections/invitation-section.tsx",
-                                            lineNumber: 34,
+                                            lineNumber: 53,
                                             columnNumber: 15
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h2", {
@@ -956,7 +984,7 @@ function InvitationSection({ language, onShare }) {
                                             children: copy.invitationTitle
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/sections/invitation-section.tsx",
-                                            lineNumber: 37,
+                                            lineNumber: 56,
                                             columnNumber: 15
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -965,7 +993,7 @@ function InvitationSection({ language, onShare }) {
                                             children: "శ్రీ శ్రీనివాస రెడ్డి & శ్రీమతి నాగజ్యోతి\nశ్రీ శ్రీనివాస రెడ్డి & శ్రీమతి. శుష్మా"
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/sections/invitation-section.tsx",
-                                            lineNumber: 38,
+                                            lineNumber: 57,
                                             columnNumber: 15
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -974,7 +1002,7 @@ function InvitationSection({ language, onShare }) {
                                             children: copy.invitationText
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/sections/invitation-section.tsx",
-                                            lineNumber: 41,
+                                            lineNumber: 60,
                                             columnNumber: 15
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -984,7 +1012,7 @@ function InvitationSection({ language, onShare }) {
                                                     children: "Surya"
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/sections/invitation-section.tsx",
-                                                    lineNumber: 45,
+                                                    lineNumber: 64,
                                                     columnNumber: 17
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -993,20 +1021,20 @@ function InvitationSection({ language, onShare }) {
                                                     children: "&"
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/sections/invitation-section.tsx",
-                                                    lineNumber: 46,
+                                                    lineNumber: 65,
                                                     columnNumber: 17
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
                                                     children: "Shivani"
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/sections/invitation-section.tsx",
-                                                    lineNumber: 49,
+                                                    lineNumber: 68,
                                                     columnNumber: 17
                                                 }, this)
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/src/components/sections/invitation-section.tsx",
-                                            lineNumber: 44,
+                                            lineNumber: 63,
                                             columnNumber: 15
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -1015,7 +1043,7 @@ function InvitationSection({ language, onShare }) {
                                             children: language === "en" ? "Vanukuri family  ·  Palley family" : "వణుకూరి కుటుంబం  ·  పల్లె కుటుంబం"
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/sections/invitation-section.tsx",
-                                            lineNumber: 51,
+                                            lineNumber: 70,
                                             columnNumber: 15
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1028,7 +1056,7 @@ function InvitationSection({ language, onShare }) {
                                                             children: language === "en" ? "THE AUSPICIOUS DAY" : "శుభదినం"
                                                         }, void 0, false, {
                                                             fileName: "[project]/src/components/sections/invitation-section.tsx",
-                                                            lineNumber: 58,
+                                                            lineNumber: 77,
                                                             columnNumber: 19
                                                         }, this),
                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("strong", {
@@ -1036,20 +1064,20 @@ function InvitationSection({ language, onShare }) {
                                                             children: __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$data$2f$wedding$2e$ts__$5b$app$2d$client$5d$__$28$ecmascript$29$__["weddingDetails"].date[language]
                                                         }, void 0, false, {
                                                             fileName: "[project]/src/components/sections/invitation-section.tsx",
-                                                            lineNumber: 59,
+                                                            lineNumber: 78,
                                                             columnNumber: 19
                                                         }, this)
                                                     ]
                                                 }, void 0, true, {
                                                     fileName: "[project]/src/components/sections/invitation-section.tsx",
-                                                    lineNumber: 57,
+                                                    lineNumber: 76,
                                                     columnNumber: 17
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("i", {
                                                     "aria-hidden": "true"
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/sections/invitation-section.tsx",
-                                                    lineNumber: 61,
+                                                    lineNumber: 80,
                                                     columnNumber: 17
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1059,7 +1087,7 @@ function InvitationSection({ language, onShare }) {
                                                             children: language === "en" ? "MUHURTHAM" : "ముహూర్తం"
                                                         }, void 0, false, {
                                                             fileName: "[project]/src/components/sections/invitation-section.tsx",
-                                                            lineNumber: 63,
+                                                            lineNumber: 82,
                                                             columnNumber: 19
                                                         }, this),
                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("strong", {
@@ -1067,20 +1095,20 @@ function InvitationSection({ language, onShare }) {
                                                             children: __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$data$2f$wedding$2e$ts__$5b$app$2d$client$5d$__$28$ecmascript$29$__["weddingDetails"].muhurtham[language]
                                                         }, void 0, false, {
                                                             fileName: "[project]/src/components/sections/invitation-section.tsx",
-                                                            lineNumber: 64,
+                                                            lineNumber: 83,
                                                             columnNumber: 19
                                                         }, this)
                                                     ]
                                                 }, void 0, true, {
                                                     fileName: "[project]/src/components/sections/invitation-section.tsx",
-                                                    lineNumber: 62,
+                                                    lineNumber: 81,
                                                     columnNumber: 17
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("i", {
                                                     "aria-hidden": "true"
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/sections/invitation-section.tsx",
-                                                    lineNumber: 66,
+                                                    lineNumber: 85,
                                                     columnNumber: 17
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1090,7 +1118,7 @@ function InvitationSection({ language, onShare }) {
                                                             children: language === "en" ? "AT" : "వేదిక"
                                                         }, void 0, false, {
                                                             fileName: "[project]/src/components/sections/invitation-section.tsx",
-                                                            lineNumber: 68,
+                                                            lineNumber: 87,
                                                             columnNumber: 19
                                                         }, this),
                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("strong", {
@@ -1098,19 +1126,19 @@ function InvitationSection({ language, onShare }) {
                                                             children: __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$data$2f$wedding$2e$ts__$5b$app$2d$client$5d$__$28$ecmascript$29$__["weddingDetails"].venue.name
                                                         }, void 0, false, {
                                                             fileName: "[project]/src/components/sections/invitation-section.tsx",
-                                                            lineNumber: 69,
+                                                            lineNumber: 88,
                                                             columnNumber: 19
                                                         }, this)
                                                     ]
                                                 }, void 0, true, {
                                                     fileName: "[project]/src/components/sections/invitation-section.tsx",
-                                                    lineNumber: 67,
+                                                    lineNumber: 86,
                                                     columnNumber: 17
                                                 }, this)
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/src/components/sections/invitation-section.tsx",
-                                            lineNumber: 56,
+                                            lineNumber: 75,
                                             columnNumber: 15
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -1119,7 +1147,7 @@ function InvitationSection({ language, onShare }) {
                                             children: "మీ రాకతో మా ఆనందం పరిపూర్ణమవుతుంది"
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/sections/invitation-section.tsx",
-                                            lineNumber: 72,
+                                            lineNumber: 91,
                                             columnNumber: 15
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -1128,7 +1156,7 @@ function InvitationSection({ language, onShare }) {
                                             children: copy.invitationClosing
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/sections/invitation-section.tsx",
-                                            lineNumber: 75,
+                                            lineNumber: 94,
                                             columnNumber: 15
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1137,7 +1165,7 @@ function InvitationSection({ language, onShare }) {
                                             children: [
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {}, void 0, false, {
                                                     fileName: "[project]/src/components/sections/invitation-section.tsx",
-                                                    lineNumber: 79,
+                                                    lineNumber: 98,
                                                     columnNumber: 17
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$sparkles$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__Sparkles$3e$__["Sparkles"], {
@@ -1145,24 +1173,24 @@ function InvitationSection({ language, onShare }) {
                                                     strokeWidth: 1.3
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/sections/invitation-section.tsx",
-                                                    lineNumber: 80,
+                                                    lineNumber: 99,
                                                     columnNumber: 17
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {}, void 0, false, {
                                                     fileName: "[project]/src/components/sections/invitation-section.tsx",
-                                                    lineNumber: 81,
+                                                    lineNumber: 100,
                                                     columnNumber: 17
                                                 }, this)
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/src/components/sections/invitation-section.tsx",
-                                            lineNumber: 78,
+                                            lineNumber: 97,
                                             columnNumber: 15
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/src/components/sections/invitation-section.tsx",
-                                    lineNumber: 27,
+                                    lineNumber: 46,
                                     columnNumber: 13
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1173,23 +1201,23 @@ function InvitationSection({ language, onShare }) {
                                         fill: "currentColor"
                                     }, void 0, false, {
                                         fileName: "[project]/src/components/sections/invitation-section.tsx",
-                                        lineNumber: 85,
+                                        lineNumber: 104,
                                         columnNumber: 15
                                     }, this)
                                 }, void 0, false, {
                                     fileName: "[project]/src/components/sections/invitation-section.tsx",
-                                    lineNumber: 84,
+                                    lineNumber: 103,
                                     columnNumber: 13
                                 }, this)
                             ]
                         }, void 0, true, {
                             fileName: "[project]/src/components/sections/invitation-section.tsx",
-                            lineNumber: 26,
+                            lineNumber: 45,
                             columnNumber: 11
                         }, this)
                     }, void 0, false, {
                         fileName: "[project]/src/components/sections/invitation-section.tsx",
-                        lineNumber: 25,
+                        lineNumber: 44,
                         columnNumber: 9
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1206,34 +1234,35 @@ function InvitationSection({ language, onShare }) {
                                         "aria-hidden": "true"
                                     }, void 0, false, {
                                         fileName: "[project]/src/components/sections/invitation-section.tsx",
-                                        lineNumber: 92,
+                                        lineNumber: 111,
                                         columnNumber: 13
                                     }, this),
                                     copy.shareWhatsapp
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/src/components/sections/invitation-section.tsx",
-                                lineNumber: 91,
+                                lineNumber: 110,
                                 columnNumber: 11
                             }, this),
-                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
                                 className: "button button--ghost button--full",
-                                href: "#events",
+                                type: "button",
+                                onClick: handleOpenVideo,
                                 lang: language,
                                 children: [
-                                    language === "en" ? "See the wedding schedule" : "వేడుకల వివరాలు",
-                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                        "aria-hidden": "true",
-                                        children: "↘"
+                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$play$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__Play$3e$__["Play"], {
+                                        size: 15,
+                                        "aria-hidden": "true"
                                     }, void 0, false, {
                                         fileName: "[project]/src/components/sections/invitation-section.tsx",
-                                        lineNumber: 97,
+                                        lineNumber: 115,
                                         columnNumber: 13
-                                    }, this)
+                                    }, this),
+                                    language === "en" ? "Video invitation" : "వీడియో ఆహ్వానం"
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/src/components/sections/invitation-section.tsx",
-                                lineNumber: 95,
+                                lineNumber: 114,
                                 columnNumber: 11
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
@@ -1248,35 +1277,94 @@ function InvitationSection({ language, onShare }) {
                                         "aria-hidden": "true"
                                     }, void 0, false, {
                                         fileName: "[project]/src/components/sections/invitation-section.tsx",
-                                        lineNumber: 106,
+                                        lineNumber: 125,
                                         columnNumber: 13
                                     }, this),
                                     copy.addToCalendar
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/src/components/sections/invitation-section.tsx",
-                                lineNumber: 99,
+                                lineNumber: 118,
                                 columnNumber: 11
                             }, this)
                         ]
                     }, void 0, true, {
                         fileName: "[project]/src/components/sections/invitation-section.tsx",
-                        lineNumber: 90,
+                        lineNumber: 109,
                         columnNumber: 9
                     }, this)
                 ]
             }, void 0, true, {
                 fileName: "[project]/src/components/sections/invitation-section.tsx",
-                lineNumber: 24,
+                lineNumber: 43,
                 columnNumber: 7
+            }, this),
+            videoOpen && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                className: "video-modal",
+                role: "dialog",
+                "aria-modal": "true",
+                "aria-label": language === "en" ? "Video invitation" : "వీడియో ఆహ్వానం",
+                children: [
+                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                        className: "video-modal__backdrop",
+                        onClick: ()=>setVideoOpen(false)
+                    }, void 0, false, {
+                        fileName: "[project]/src/components/sections/invitation-section.tsx",
+                        lineNumber: 133,
+                        columnNumber: 11
+                    }, this),
+                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                        className: "video-modal__dialog",
+                        children: [
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
+                                className: "video-modal__close",
+                                type: "button",
+                                onClick: ()=>setVideoOpen(false),
+                                "aria-label": language === "en" ? "Close video" : "వీడియో మూసివేయండి",
+                                children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$x$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__X$3e$__["X"], {
+                                    size: 20,
+                                    "aria-hidden": "true"
+                                }, void 0, false, {
+                                    fileName: "[project]/src/components/sections/invitation-section.tsx",
+                                    lineNumber: 141,
+                                    columnNumber: 15
+                                }, this)
+                            }, void 0, false, {
+                                fileName: "[project]/src/components/sections/invitation-section.tsx",
+                                lineNumber: 135,
+                                columnNumber: 13
+                            }, this),
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("iframe", {
+                                className: "video-modal__frame",
+                                src: VIDEO_EMBED_URL,
+                                title: language === "en" ? "Wedding video invitation" : "పెళ్లి వీడియో ఆహ్వానం",
+                                allow: "autoplay; encrypted-media; picture-in-picture; fullscreen",
+                                allowFullScreen: true
+                            }, void 0, false, {
+                                fileName: "[project]/src/components/sections/invitation-section.tsx",
+                                lineNumber: 143,
+                                columnNumber: 13
+                            }, this)
+                        ]
+                    }, void 0, true, {
+                        fileName: "[project]/src/components/sections/invitation-section.tsx",
+                        lineNumber: 134,
+                        columnNumber: 11
+                    }, this)
+                ]
+            }, void 0, true, {
+                fileName: "[project]/src/components/sections/invitation-section.tsx",
+                lineNumber: 132,
+                columnNumber: 9
             }, this)
         ]
     }, void 0, true, {
         fileName: "[project]/src/components/sections/invitation-section.tsx",
-        lineNumber: 16,
+        lineNumber: 35,
         columnNumber: 5
     }, this);
 }
+_s(InvitationSection, "R+Yft8E8PH6APmZMgf4Ydu/rWGQ=");
 _c = InvitationSection;
 var _c;
 __turbopack_context__.k.register(_c, "InvitationSection");
@@ -2577,7 +2665,8 @@ function WeddingExperience({ initialCountdown }) {
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$sections$2f$invitation$2d$section$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["InvitationSection"], {
                         language: language,
-                        onShare: shareInvitation
+                        onShare: shareInvitation,
+                        onOpenVideo: stopMusic
                     }, void 0, false, {
                         fileName: "[project]/src/components/wedding-experience.tsx",
                         lineNumber: 85,
@@ -2730,8 +2819,8 @@ const pageCopy = {
         venueText: "Under a canopy of coconut leaves, beside a quiet Godavari canal, we are gathering where the land and our family stories have always belonged.",
         venueDirections: "Get directions",
         venueNoteTitle: "A few helpful notes",
-        venueParking: "Guest parking and assisted drop-off are available .",
-        venueArrival: "The venue is a short drive from Red Cross, NC – Approximately 2 miles..",
+        venueParking: "Guest parking is available .",
+        venueArrival: "Venue is 20 minutes from GreensBoro...",
         traditionsEyebrow: "Our traditions",
         traditionsTitle: "Little rituals. A lifetime of meaning.",
         traditionsText: "Every gesture says something the heart already knows — about partnership, abundance, and the families who walk beside us.",
@@ -2989,20 +3078,64 @@ function useAmbientAudio() {
                     }["useAmbientAudio.useEffect.removeListeners"]);
                 }
             }["useAmbientAudio.useEffect.removeListeners"];
+            const attemptPlay = {
+                "useAmbientAudio.useEffect.attemptPlay": ()=>{
+                    const audio = ensureAudio();
+                    audio.muted = false;
+                    return audio.play().then({
+                        "useAmbientAudio.useEffect.attemptPlay": ()=>{
+                            if (active) setIsPlaying(true);
+                            return true;
+                        }
+                    }["useAmbientAudio.useEffect.attemptPlay"]).catch({
+                        "useAmbientAudio.useEffect.attemptPlay": ()=>{
+                            audio.muted = true;
+                            return audio.play().catch({
+                                "useAmbientAudio.useEffect.attemptPlay": ()=>undefined
+                            }["useAmbientAudio.useEffect.attemptPlay"]).then({
+                                "useAmbientAudio.useEffect.attemptPlay": ()=>{
+                                    if (active) setIsPlaying(false);
+                                    return false;
+                                }
+                            }["useAmbientAudio.useEffect.attemptPlay"]);
+                        }
+                    }["useAmbientAudio.useEffect.attemptPlay"]);
+                }
+            }["useAmbientAudio.useEffect.attemptPlay"];
             const onFirstInteraction = {
                 "useAmbientAudio.useEffect.onFirstInteraction": ()=>{
-                    if (!active || manuallyPausedRef.current) {
+                    if (!active || manuallyPausedRef.current || document.hidden) {
                         removeListeners();
                         return;
                     }
-                    void start().then({
+                    void attemptPlay().then({
                         "useAmbientAudio.useEffect.onFirstInteraction": (played)=>{
                             if (played) removeListeners();
                         }
                     }["useAmbientAudio.useEffect.onFirstInteraction"]);
                 }
             }["useAmbientAudio.useEffect.onFirstInteraction"];
-            void start().then({
+            const pauseForBackground = {
+                "useAmbientAudio.useEffect.pauseForBackground": ()=>{
+                    const audio = audioRef.current;
+                    if (audio && !audio.paused) {
+                        audio.pause();
+                        if (active) setIsPlaying(false);
+                    }
+                }
+            }["useAmbientAudio.useEffect.pauseForBackground"];
+            const onVisibilityChange = {
+                "useAmbientAudio.useEffect.onVisibilityChange": ()=>{
+                    if (document.hidden) {
+                        pauseForBackground();
+                    } else if (active && !manuallyPausedRef.current) {
+                        void attemptPlay();
+                    }
+                }
+            }["useAmbientAudio.useEffect.onVisibilityChange"];
+            document.addEventListener("visibilitychange", onVisibilityChange);
+            window.addEventListener("pagehide", pauseForBackground);
+            void attemptPlay().then({
                 "useAmbientAudio.useEffect": (played)=>{
                     if (!active || played || manuallyPausedRef.current) return;
                     interactionEvents.forEach({
@@ -3017,6 +3150,8 @@ function useAmbientAudio() {
                 "useAmbientAudio.useEffect": ()=>{
                     active = false;
                     removeListeners();
+                    document.removeEventListener("visibilitychange", onVisibilityChange);
+                    window.removeEventListener("pagehide", pauseForBackground);
                     const audio = audioRef.current;
                     if (audio) {
                         audio.pause();
@@ -3027,7 +3162,7 @@ function useAmbientAudio() {
             })["useAmbientAudio.useEffect"];
         }
     }["useAmbientAudio.useEffect"], [
-        start
+        ensureAudio
     ]);
     return {
         isPlaying,
@@ -3125,6 +3260,6 @@ if (typeof globalThis.$RefreshHelpers$ === 'object' && globalThis.$RefreshHelper
     __turbopack_context__.k.registerExports(__turbopack_context__.m, globalThis.$RefreshHelpers$);
 }
 }),
-]);})()
+]);
 
 //# sourceMappingURL=src_1drf-t8t-hgd1._.js.map
