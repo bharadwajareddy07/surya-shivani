@@ -7,3 +7,4 @@
 {"timestamp":"00:09:26.631","source":"Server","level":"LOG","message":"✓ Compiled in 199ms"}
 {"timestamp":"00:09:29.171","source":"Server","level":"LOG","message":"✓ Compiled in 377ms"}
 {"timestamp":"00:20:17.527","source":"Server","level":"LOG","message":"✓ Compiled in 258ms"}
+{"timestamp":"00:22:16.678","source":"Browser","level":"INFO","message":"Download the React DevTools for a better development experience: https://react.dev/link/react-devtools"}
