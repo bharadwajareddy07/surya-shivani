@@ -1,6 +1,6 @@
 # Mana Pelli — Surya & Shivani
 
-A mobile-first bilingual (English & Telugu) wedding invitation website for **Surya & Shivani** (**Sunday, 13 December 2026** at **Whispering Oaks, Julian, NC**). Built with Next.js (App Router, static export), React, TypeScript, and hand-written CSS.
+A mobile-first bilingual (English & Telugu) wedding invitation website for **Surya & Shivani** (**Sunday, 13 December 2026** at **Whispering Oaks, Julian, NC**). Built with Next.js (App Router, static export), React, TypeScript, and **hand-written CSS**.
 
 ## Features
 
