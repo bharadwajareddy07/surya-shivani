@@ -20,7 +20,7 @@ export function VenueSection({ language }: VenueSectionProps) {
         <div className="venue-grid">
           <Reveal className="venue-photo" delay={0.04}>
             <Image
-              src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QUM7KB5nEg_7Bps3PxWPI3Qph4OsyzKS-I5viardHdFOPInJFFdQrFKhqmFLdQ1qhZqs9likAZPcChxVEDe0jvd7Rdvuy71zTLEsBibTu3XIBYpSvLkv7t9c8kneHCwWRY6dDg=s1360-w1360-h1020-rw"
+              src="https://static.wixstatic.com/media/e44a76_0580ecec06464b9091b9a857ecc4ab51~mv2.jpg/v1/fill/w_828,h_1115,fp_0.50_0.50,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/e44a76_0580ecec06464b9091b9a857ecc4ab51~mv2.jpg"
               alt={
                 language === "en"
                   ? `${weddingDetails.venue.name} venue`
