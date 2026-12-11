@@ -36,9 +36,9 @@ export function VenueSection({ language }: VenueSectionProps) {
                 ? "A little closer to our home ,."
                 : "ఇంటికి కొంచెం దగ్గరగా ."}
             </p>
-            <div className="venue-photo__pin" aria-hidden="true">
-              <MapPin size={19} strokeWidth={1.5} />
-            </div>
+
+            <MapPin size={19} strokeWidth={1.5} />
+
           </Reveal>
 
           <Reveal className="venue-info" delay={0.1}>
