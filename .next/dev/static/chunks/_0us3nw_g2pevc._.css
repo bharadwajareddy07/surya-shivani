@@ -1017,6 +1017,14 @@ main > section {
   place-items: center;
   transition: color .2s, border-color .2s;
   display: grid;
+  overflow: hidden;
+}
+
+.brand__mark img, .footer-brand > span img {
+  -o-object-fit: cover;
+  object-fit: cover;
+  width: 100%;
+  height: 100%;
 }
 
 .site-header--scrolled .brand__mark {
@@ -3578,6 +3586,7 @@ body.lightbox-open .bottom-nav, body.menu-open .bottom-nav {
   height: 38px;
   margin-bottom: 4px;
   display: grid;
+  overflow: hidden;
 }
 
 .footer-brand b {

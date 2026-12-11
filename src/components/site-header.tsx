@@ -1,8 +1,9 @@
 "use client";
 
 import { useCallback, useEffect, useRef, useState } from "react";
-import { Flower2, Menu, Music2, Pause, Share2, X } from "lucide-react";
+import { Menu, Music2, Pause, Share2, X } from "lucide-react";
 import { pageCopy, type Language } from "@/data/wedding";
+import { withBasePath } from "@/lib/asset-path";
 
 interface SiteHeaderProps {
   language: Language;
@@ -74,7 +75,7 @@ export function SiteHeader({ language, onLanguageChange, onShare, musicOn, onTog
       <div className="site-header__inner">
         <a className="brand" href="#home" aria-label="Mana Pelli — home" onClick={closeMenu}>
           <span className="brand__mark">
-            <Flower2 size={18} strokeWidth={1.5} aria-hidden="true" />
+            <img src={withBasePath("/images/logo.jpg")} alt="" aria-hidden="true" />
           </span>
           <span className="brand__text">
             <span className="brand__name">Mana Pelli</span>
