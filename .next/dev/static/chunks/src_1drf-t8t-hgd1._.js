@@ -1425,48 +1425,12 @@ function VenueSection({ language }) {
                                 lineNumber: 33,
                                 columnNumber: 13
                             }, this),
-                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                className: "venue-photo__badge",
-                                "aria-hidden": "true",
-                                children: [
-                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$trees$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__Trees$3e$__["Trees"], {
-                                        size: 17,
-                                        strokeWidth: 1.4
-                                    }, void 0, false, {
-                                        fileName: "[project]/src/components/sections/venue-section.tsx",
-                                        lineNumber: 35,
-                                        columnNumber: 15
-                                    }, this),
-                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                        children: [
-                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("br", {}, void 0, false, {
-                                                fileName: "[project]/src/components/sections/venue-section.tsx",
-                                                lineNumber: 38,
-                                                columnNumber: 17
-                                            }, this),
-                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("b", {}, void 0, false, {
-                                                fileName: "[project]/src/components/sections/venue-section.tsx",
-                                                lineNumber: 39,
-                                                columnNumber: 17
-                                            }, this)
-                                        ]
-                                    }, void 0, true, {
-                                        fileName: "[project]/src/components/sections/venue-section.tsx",
-                                        lineNumber: 36,
-                                        columnNumber: 15
-                                    }, this)
-                                ]
-                            }, void 0, true, {
-                                fileName: "[project]/src/components/sections/venue-section.tsx",
-                                lineNumber: 34,
-                                columnNumber: 13
-                            }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
                                 className: "venue-photo__caption",
                                 children: language === "en" ? "A little closer to our home ,." : "ఇంటికి కొంచెం దగ్గరగా ."
                             }, void 0, false, {
                                 fileName: "[project]/src/components/sections/venue-section.tsx",
-                                lineNumber: 42,
+                                lineNumber: 34,
                                 columnNumber: 13
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1477,12 +1441,12 @@ function VenueSection({ language }) {
                                     strokeWidth: 1.5
                                 }, void 0, false, {
                                     fileName: "[project]/src/components/sections/venue-section.tsx",
-                                    lineNumber: 48,
+                                    lineNumber: 40,
                                     columnNumber: 15
                                 }, this)
                             }, void 0, false, {
                                 fileName: "[project]/src/components/sections/venue-section.tsx",
-                                lineNumber: 47,
+                                lineNumber: 39,
                                 columnNumber: 13
                             }, this)
                         ]
@@ -1504,14 +1468,14 @@ function VenueSection({ language }) {
                                         "aria-hidden": "true"
                                     }, void 0, false, {
                                         fileName: "[project]/src/components/sections/venue-section.tsx",
-                                        lineNumber: 54,
+                                        lineNumber: 46,
                                         columnNumber: 15
                                     }, this),
                                     language === "en" ? "OUR CELEBRATION ADDRESS" : "మా వేడుక చిరునామా"
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/src/components/sections/venue-section.tsx",
-                                lineNumber: 53,
+                                lineNumber: 45,
                                 columnNumber: 13
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h3", {
@@ -1519,7 +1483,7 @@ function VenueSection({ language }) {
                                 children: __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$data$2f$wedding$2e$ts__$5b$app$2d$client$5d$__$28$ecmascript$29$__["weddingDetails"].venue.name
                             }, void 0, false, {
                                 fileName: "[project]/src/components/sections/venue-section.tsx",
-                                lineNumber: 57,
+                                lineNumber: 49,
                                 columnNumber: 13
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -1527,7 +1491,7 @@ function VenueSection({ language }) {
                                 children: __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$data$2f$wedding$2e$ts__$5b$app$2d$client$5d$__$28$ecmascript$29$__["weddingDetails"].venue.address
                             }, void 0, false, {
                                 fileName: "[project]/src/components/sections/venue-section.tsx",
-                                lineNumber: 58,
+                                lineNumber: 50,
                                 columnNumber: 13
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
@@ -1542,14 +1506,14 @@ function VenueSection({ language }) {
                                         "aria-hidden": "true"
                                     }, void 0, false, {
                                         fileName: "[project]/src/components/sections/venue-section.tsx",
-                                        lineNumber: 67,
+                                        lineNumber: 59,
                                         columnNumber: 15
                                     }, this),
                                     copy.venueDirections
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/src/components/sections/venue-section.tsx",
-                                lineNumber: 60,
+                                lineNumber: 52,
                                 columnNumber: 13
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1560,7 +1524,7 @@ function VenueSection({ language }) {
                                         children: copy.venueNoteTitle
                                     }, void 0, false, {
                                         fileName: "[project]/src/components/sections/venue-section.tsx",
-                                        lineNumber: 72,
+                                        lineNumber: 64,
                                         columnNumber: 15
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1572,12 +1536,12 @@ function VenueSection({ language }) {
                                                     size: 16
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/sections/venue-section.tsx",
-                                                    lineNumber: 75,
+                                                    lineNumber: 67,
                                                     columnNumber: 19
                                                 }, this)
                                             }, void 0, false, {
                                                 fileName: "[project]/src/components/sections/venue-section.tsx",
-                                                lineNumber: 74,
+                                                lineNumber: 66,
                                                 columnNumber: 17
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -1585,13 +1549,13 @@ function VenueSection({ language }) {
                                                 children: copy.venueParking
                                             }, void 0, false, {
                                                 fileName: "[project]/src/components/sections/venue-section.tsx",
-                                                lineNumber: 77,
+                                                lineNumber: 69,
                                                 columnNumber: 17
                                             }, this)
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/src/components/sections/venue-section.tsx",
-                                        lineNumber: 73,
+                                        lineNumber: 65,
                                         columnNumber: 15
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1603,12 +1567,12 @@ function VenueSection({ language }) {
                                                     size: 16
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/sections/venue-section.tsx",
-                                                    lineNumber: 81,
+                                                    lineNumber: 73,
                                                     columnNumber: 19
                                                 }, this)
                                             }, void 0, false, {
                                                 fileName: "[project]/src/components/sections/venue-section.tsx",
-                                                lineNumber: 80,
+                                                lineNumber: 72,
                                                 columnNumber: 17
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -1616,19 +1580,19 @@ function VenueSection({ language }) {
                                                 children: copy.venueArrival
                                             }, void 0, false, {
                                                 fileName: "[project]/src/components/sections/venue-section.tsx",
-                                                lineNumber: 83,
+                                                lineNumber: 75,
                                                 columnNumber: 17
                                             }, this)
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/src/components/sections/venue-section.tsx",
-                                        lineNumber: 79,
+                                        lineNumber: 71,
                                         columnNumber: 15
                                     }, this)
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/src/components/sections/venue-section.tsx",
-                                lineNumber: 71,
+                                lineNumber: 63,
                                 columnNumber: 13
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -1636,13 +1600,13 @@ function VenueSection({ language }) {
                                 lang: "te"
                             }, void 0, false, {
                                 fileName: "[project]/src/components/sections/venue-section.tsx",
-                                lineNumber: 86,
+                                lineNumber: 78,
                                 columnNumber: 13
                             }, this)
                         ]
                     }, void 0, true, {
                         fileName: "[project]/src/components/sections/venue-section.tsx",
-                        lineNumber: 52,
+                        lineNumber: 44,
                         columnNumber: 11
                     }, this)
                 ]

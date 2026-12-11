@@ -31,14 +31,6 @@ export function VenueSection({ language }: VenueSectionProps) {
               className="cover-image"
             />
             <div className="venue-photo__shade" />
-            <div className="venue-photo__badge" aria-hidden="true">
-              <Trees size={17} strokeWidth={1.4} />
-              <span>
-
-                <br />
-                <b></b>
-              </span>
-            </div>
             <p className="venue-photo__caption">
               {language === "en"
                 ? "A little closer to our home ,."
