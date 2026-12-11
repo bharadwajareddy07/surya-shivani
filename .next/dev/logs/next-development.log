@@ -10,3 +10,21 @@
 {"timestamp":"00:23:41.847","source":"Browser","level":"INFO","message":"Download the React DevTools for a better development experience: https://react.dev/link/react-devtools"}
 {"timestamp":"00:24:02.076","source":"Server","level":"LOG","message":"✓ Compiled in 196ms"}
 {"timestamp":"00:24:12.719","source":"Browser","level":"INFO","message":"Download the React DevTools for a better development experience: https://react.dev/link/react-devtools"}
+{"timestamp":"00:31:59.333","source":"Server","level":"LOG","message":"✓ Compiled in 363ms"}
+{"timestamp":"00:35:57.050","source":"Server","level":"LOG","message":"✓ Compiled in 227ms"}
+{"timestamp":"00:35:57.897","source":"Server","level":"LOG","message":"✓ Compiled in 277ms"}
+{"timestamp":"00:35:58.695","source":"Server","level":"LOG","message":"✓ Compiled in 283ms"}
+{"timestamp":"00:36:17.160","source":"Server","level":"LOG","message":"✓ Compiled in 182ms"}
+{"timestamp":"00:36:17.432","source":"Server","level":"LOG","message":"✓ Compiled in 234ms"}
+{"timestamp":"00:36:17.788","source":"Server","level":"LOG","message":"✓ Compiled in 217ms"}
+{"timestamp":"00:36:18.243","source":"Server","level":"LOG","message":"✓ Compiled in 275ms"}
+{"timestamp":"00:36:18.525","source":"Server","level":"LOG","message":"✓ Compiled in 197ms"}
+{"timestamp":"00:36:18.852","source":"Server","level":"LOG","message":"✓ Compiled in 188ms"}
+{"timestamp":"00:36:19.414","source":"Server","level":"LOG","message":"✓ Compiled in 181ms"}
+{"timestamp":"00:36:19.748","source":"Server","level":"WARN","message":"⚠ Fast Refresh had to perform a full reload due to a runtime error."}
+{"timestamp":"00:36:20.087","source":"Server","level":"ERROR","message":"⨯ ReferenceError: useVisitorTimeZone is not defined"}
+{"timestamp":"00:36:20.127","source":"Server","level":"LOG","message":"✓ Compiled in 284ms"}
+{"timestamp":"00:36:20.549","source":"Browser","level":"INFO","message":"Download the React DevTools for a better development experience: https://react.dev/link/react-devtools"}
+{"timestamp":"00:37:49.677","source":"Browser","level":"ERROR","message":"Uncaught ReferenceError: useVisitorTimeZone is not defined\n    at SiteFooter (src/components/site-footer.tsx:1:1)\n    at WeddingExperience (src/components/wedding-experience.tsx:86:33)\n    at HomePage (src\\app\\page.tsx:42:7)\n\u001b[31m\u001b[1m>\u001b[0m \u001b[90m1 |\u001b[0m \u001b[32m\"use client\"\u001b[0m;\n  \u001b[90m  |\u001b[0m \u001b[31m\u001b[1m^\u001b[0m\n  \u001b[90m2 |\u001b[0m\n  \u001b[90m3 |\u001b[0m \u001b[36mimport\u001b[0m { \u001b[33mArrowUp\u001b[0m, \u001b[33mFlower2\u001b[0m, \u001b[33mHeart\u001b[0m, \u001b[33mShare2\u001b[0m } \u001b[36mfrom\u001b[0m \u001b[32m\"lucide-react\"\u001b[0m;\n  \u001b[90m4 |\u001b[0m \u001b[36mimport\u001b[0m { weddingDetails, pageCopy, \u001b[36mtype\u001b[0m \u001b[33mLanguage\u001b[0m } \u001b[36mfrom\u001b[0m \u001b[32m\"@/data/wedding\"\u001b[0m;"}
+{"timestamp":"00:37:49.678","source":"Server","level":"ERROR","message":"[browser] \"\\u001b[31mUncaught ReferenceError: useVisitorTimeZone is not defined\\u001b[39m\\n\\u001b[31m    at SiteFooter (src/components/site-footer.tsx:1:1)\\n    at WeddingExperience (src/components/wedding-experience.tsx:86:33)\\n    at HomePage (src\\\\app\\\\page.tsx:42:7)\\u001b[39m\\n\\u001b[31m\\u001b[1m>\\u001b[0m \\u001b[90m1 |\\u001b[0m \\u001b[32m\\\"use client\\\"\\u001b[0m;\\n  \\u001b[90m  |\\u001b[0m \\u001b[31m\\u001b[1m^\\u001b[0m\\n  \\u001b[90m2 |\\u001b[0m\\n  \\u001b[90m3 |\\u001b[0m \\u001b[36mimport\\u001b[0m { \\u001b[33mArrowUp\\u001b[0m, \\u001b[33mFlower2\\u001b[0m, \\u001b[33mHeart\\u001b[0m, \\u001b[33mShare2\\u001b[0m } \\u001b[36mfrom\\u001b[0m \\u001b[32m\\\"lucide-react\\\"\\u001b[0m;\\n  \\u001b[90m4 |\\u001b[0m \\u001b[36mimport\\u001b[0m { weddingDetails, pageCopy, \\u001b[36mtype\\u001b[0m \\u001b[33mLanguage\\u001b[0m } \\u001b[36mfrom\\u001b[0m \\u001b[32m\\\"@/data/wedding\\\"\\u001b[0m;\""}
+{"timestamp":"00:37:52.997","source":"Browser","level":"INFO","message":"Download the React DevTools for a better development experience: https://react.dev/link/react-devtools"}

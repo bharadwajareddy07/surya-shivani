@@ -27,7 +27,7 @@ const eventSchema = {
     name: "Mana Pelli — Surya weds Shivani",
     description: "శ్రీరస్తు శుభమస్తు. The Telugu wedding of Surya and Shivani, with the muhurtham at 6:55 Pm.",
     startDate: __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$data$2f$wedding$2e$ts__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["weddingDetails"].dateISO,
-    endDate: "2026-12-13T21:00:00+05:30",
+    endDate: "2026-12-13T21:55:00-05:00",
     eventStatus: "https://schema.org/EventScheduled",
     eventAttendanceMode: "https://schema.org/OfflineEventAttendanceMode",
     image: [
@@ -116,33 +116,34 @@ __turbopack_context__.s([
     ()=>weddingDetails
 ]);
 const weddingDetails = {
-    dateISO: "2026-12-13T18:00:00+05:30",
+    dateISO: "2026-12-13T18:55:00-05:00",
+    officialTimeZone: "America/New_York",
     date: {
-        en: "Sunday, 13 December 2026",
-        te: "ఆదివారం, 13 డిసెంబరు 2026"
+        en: "December 13, 2026",
+        te: "డిసెంబర్ 13, 2026"
     },
     dateShort: {
         en: "13 Dec 2026",
-        te: "13 డిసెంబరు 2026"
+        te: "13 డిసెం 2026"
     },
     day: {
         en: "Sunday",
         te: "ఆదివారం"
     },
     muhurtham: {
-        en: "from 6:00PM in the evening",
-        te: "సాయంకాలం 6:00pm గంటలకు"
+        en: "6:55 PM",
+        te: "సాయంకాలం 6:55"
     },
     muhurthamShort: {
-        en: "6:00 PM",
-        te: "సాయంకాలం 6:00pm"
+        en: "6:55 PM",
+        te: "6:55 PM"
     },
     venue: {
         name: "Whispering Oaks",
         address: "4572 old julian road,julian ,North Carolina 27283 (U.S.A)"
     },
     mapsUrl: "https://www.google.com/maps?mstk=AUtExfBokXQi-XsZEtnY3LlLYWjd1eUk2fSdbREmZ3xMTycezzCzbNhVugTLvw1NkMvCffcE78gLeFIw5YF6BB7OmtI8HsDZB2FYLXtpugGbQToqYd21cM9UxPbsEcJCPeTwJTmCNbVFZ8DO0k1EG6l_9HHsC5jufjO8YvB_fLhcY39k3RU&hl=te&pvq=Cg0vZy8xMWJfMnNxOHN0Sh53aGlzcGVyaW5nIG9ha3Mgbm9ydGggY2Fyb2xpbmGAAQGQAQE&fvr=1&vet=10CAAQoqAOahcKEwiQqriSwa-YAxUAAAAAHQAAAAAQBQ..i&cs=0&um=1&ie=UTF-8&fb=1&gl=in&sa=X&geocode=KWMH7wsQPFOIMVgvWMSHQX9W&daddr=4752+Old+Julian+Rd,+Julian,+NC+27283,+%E0%B0%AF%E0%B1%81%E0%B0%A8%E0%B1%88%E0%B0%9F%E0%B1%86%E0%B0%A1%E0%B1%8D+%E0%B0%B8%E0%B1%8D%E0%B0%9F%E0%B1%87%E0%B0%9F%E0%B1%8D%E0%B0%B8%E0%B1%8D",
-    calendarUrl: "https://calendar.google.com/calendar/render?action=TEMPLATE" + "&text=" + encodeURIComponent("Venu weds Sravya · Mana Pelli") + "&dates=20261213T123000Z/20261213T153000Z" + "&details=" + encodeURIComponent("Muhurtham at 10:15 AM. Sri Venu Gopala Kobbarithota, Peruru Road, Amalapuram, Konaseema.") + "&location=" + encodeURIComponent("Sri Venu Gopala Kobbarithota, Amalapuram, Konaseema, Andhra Pradesh"),
+    calendarUrl: "https://calendar.google.com/calendar/render?action=TEMPLATE" + "&text=" + encodeURIComponent("Venu weds Sravya · Mana Pelli") + "&dates=20261213T235500Z/20261214T025500Z" + "&details=" + encodeURIComponent("Muhurtham at 10:15 AM. Sri Venu Gopala Kobbarithota, Peruru Road, Amalapuram, Konaseema.") + "&location=" + encodeURIComponent("Sri Venu Gopala Kobbarithota, Amalapuram, Konaseema, Andhra Pradesh"),
     bride: {
         firstName: "Shivani",
         fullName: "Shivani Palley",

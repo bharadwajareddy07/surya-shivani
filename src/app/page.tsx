@@ -11,7 +11,7 @@ const eventSchema = {
   description:
     "శ్రీరస్తు శుభమస్తు. The Telugu wedding of Surya and Shivani, with the muhurtham at 6:55 Pm.",
   startDate: weddingDetails.dateISO,
-  endDate: "2026-12-13T21:00:00+05:30",
+  endDate: "2026-12-13T21:55:00-05:00",
   eventStatus: "https://schema.org/EventScheduled",
   eventAttendanceMode: "https://schema.org/OfflineEventAttendanceMode",
   image: [`${siteUrl}/images/og-mana-pelli.jpg`],

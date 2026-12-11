@@ -6,26 +6,27 @@ export interface BilingualText {
 }
 
 export const weddingDetails = {
-  dateISO: "2026-12-13T18:00:00+05:30",
+  dateISO: "2026-12-13T18:55:00-05:00",
+  officialTimeZone: "America/New_York",
   date: {
-    en: "Sunday, 13 December 2026",
-    te: "ఆదివారం, 13 డిసెంబరు 2026",
+    en: "December 13, 2026",
+    te: "డిసెంబర్ 13, 2026",
   } satisfies BilingualText,
   dateShort: {
     en: "13 Dec 2026",
-    te: "13 డిసెంబరు 2026",
+    te: "13 డిసెం 2026",
   } satisfies BilingualText,
   day: {
     en: "Sunday",
     te: "ఆదివారం",
   } satisfies BilingualText,
   muhurtham: {
-    en: "from 6:00PM in the evening",
-    te: "సాయంకాలం 6:00pm గంటలకు",
+    en: "6:55 PM",
+    te: "సాయంకాలం 6:55",
   } satisfies BilingualText,
   muhurthamShort: {
-    en: "6:00 PM",
-    te: "సాయంకాలం 6:00pm",
+    en: "6:55 PM",
+    te: "6:55 PM",
   } satisfies BilingualText,
   venue: {
     name: "Whispering Oaks",
@@ -36,7 +37,7 @@ export const weddingDetails = {
   calendarUrl:
     "https://calendar.google.com/calendar/render?action=TEMPLATE" +
     "&text=" + encodeURIComponent("Venu weds Sravya · Mana Pelli") +
-    "&dates=20261213T123000Z/20261213T153000Z" +
+    "&dates=20261213T235500Z/20261214T025500Z" +
     "&details=" + encodeURIComponent("Muhurtham at 10:15 AM. Sri Venu Gopala Kobbarithota, Peruru Road, Amalapuram, Konaseema.") +
     "&location=" + encodeURIComponent("Sri Venu Gopala Kobbarithota, Amalapuram, Konaseema, Andhra Pradesh"),
   bride: {

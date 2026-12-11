@@ -2,6 +2,8 @@
 
 import { ArrowUp, Flower2, Heart, Share2 } from "lucide-react";
 import { weddingDetails, pageCopy, type Language } from "@/data/wedding";
+import { useVisitorTimeZone } from "@/hooks/use-visitor-timezone";
+import { formatWeddingDateTime } from "@/lib/timezone";
 
 interface SiteFooterProps {
   language: Language;
@@ -10,6 +12,8 @@ interface SiteFooterProps {
 
 export function SiteFooter({ language, onShare }: SiteFooterProps) {
   const copy = pageCopy[language];
+  const timeZone = useVisitorTimeZone();
+  const localized = formatWeddingDateTime(weddingDetails.dateISO, timeZone, language);
 
   const backToTop = () => window.scrollTo({ top: 0, behavior: "smooth" });
 
@@ -20,7 +24,7 @@ export function SiteFooter({ language, onShare }: SiteFooterProps) {
         <a className="footer-brand" href="#home" aria-label="Mana Pelli home"><span><Flower2 size={19} /></span><b>Mana Pelli</b><small className="telugu">మన పెళ్లి</small></a>
         <p className="site-footer__names">Surya <i>&</i> Shivani</p>
         <p className="site-footer__telugu telugu">{weddingDetails.tagline}</p>
-        <p className="site-footer__details">{weddingDetails.date[language]}<span>·</span>{weddingDetails.venue.name}<span>·</span></p>
+        <p className="site-footer__details">{localized.dateFull}<span>·</span>{localized.time} ({localized.timeZoneShort})<span>·</span>{weddingDetails.venue.name}</p>
         <p className="site-footer__closing">{copy.footerNote}</p>
         <div className="site-footer__actions">
           <button className="footer-share" type="button" onClick={onShare}><Share2 size={15} />{language === "en" ? "Share our invitation" : "మా ఆహ్వానాన్ని పంచుకోండి"}</button>

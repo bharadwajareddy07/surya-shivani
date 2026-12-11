@@ -5,8 +5,10 @@ import type { CSSProperties } from "react";
 import { weddingDetails, pageCopy, type Language } from "@/data/wedding";
 import { heroLandscapeLqip, heroPortraitLqip } from "@/data/hero-lqip";
 import { useCountdown } from "@/hooks/use-countdown";
+import { useVisitorTimeZone } from "@/hooks/use-visitor-timezone";
 import { withBasePath } from "@/lib/asset-path";
 import type { CountdownValue } from "@/lib/countdown";
+import { formatWeddingDateTime } from "@/lib/timezone";
 
 interface HeroProps {
   language: Language;
@@ -26,6 +28,8 @@ const heroMediaVars = {
 
 export function Hero({ language, initialCountdown, onSeeLive }: HeroProps) {
   const countdown = useCountdown(weddingDetails.dateISO, initialCountdown);
+  const timeZone = useVisitorTimeZone();
+  const localized = formatWeddingDateTime(weddingDetails.dateISO, timeZone, language);
   const copy = pageCopy[language];
   const values = countdown.isPast
     ? [0, 0, 0, 0]
@@ -107,12 +111,12 @@ export function Hero({ language, initialCountdown, onSeeLive }: HeroProps) {
         <div className="hero-details">
           <span>
             <CalendarDays size={14} strokeWidth={1.7} aria-hidden="true" />
-            {weddingDetails.dateShort[language]}
+            {localized.dateShort}
           </span>
           <i aria-hidden="true" />
           <span>
             <Clock3 size={14} strokeWidth={1.7} aria-hidden="true" />
-            {copy.muhurthamLabel} · {weddingDetails.muhurthamShort[language]}
+            {copy.muhurthamLabel} · {localized.time} ({localized.timeZoneShort})
           </span>
           <i aria-hidden="true" />
           <span>

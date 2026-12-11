@@ -4,6 +4,8 @@ import { useEffect, useState } from "react";
 import { CalendarPlus, Flower2, Heart, Leaf, Play, Share2, Sparkles, X } from "lucide-react";
 import { weddingDetails, pageCopy, type Language } from "@/data/wedding";
 import { Reveal } from "@/components/ui/reveal";
+import { useVisitorTimeZone } from "@/hooks/use-visitor-timezone";
+import { formatWeddingDateTime } from "@/lib/timezone";
 
 const VIDEO_EMBED_URL = "https://www.youtube.com/embed/F5Jnng9C9so?autoplay=1&rel=0";
 
@@ -15,6 +17,8 @@ interface InvitationSectionProps {
 
 export function InvitationSection({ language, onShare, onOpenVideo }: InvitationSectionProps) {
   const copy = pageCopy[language];
+  const timeZone = useVisitorTimeZone();
+  const localized = formatWeddingDateTime(weddingDetails.dateISO, timeZone, language);
   const [videoOpen, setVideoOpen] = useState(false);
 
   useEffect(() => {
@@ -75,12 +79,14 @@ export function InvitationSection({ language, onShare, onOpenVideo }: Invitation
               <div className="invitation-card__details">
                 <div>
                   <span lang={language}>{language === "en" ? "THE AUSPICIOUS DAY" : "శుభదినం"}</span>
-                  <strong lang={language}>{weddingDetails.date[language]}</strong>
+                  <strong lang={language}>{localized.dateFull}</strong>
                 </div>
                 <i aria-hidden="true" />
                 <div>
                   <span lang={language}>{language === "en" ? "MUHURTHAM" : "ముహూర్తం"}</span>
-                  <strong lang={language}>{weddingDetails.muhurtham[language]}</strong>
+                  <strong lang={language}>
+                    {localized.time} · {localized.timeZoneShort} ({localized.timeZone})
+                  </strong>
                 </div>
                 <i aria-hidden="true" />
                 <div>
