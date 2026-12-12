@@ -147,7 +147,7 @@ export function Hero({ language, initialCountdown, onSeeLive }: HeroProps) {
             <span aria-hidden="true">↘</span>
           </a>
           {/* Add your live stream URL inside href="" */}
-          <a className="button button--live" href="" target="_blank" rel="noopener noreferrer" onClick={onSeeLive}>
+          <a className="button button--live" href="https://evt.live/surya-weds-shivani" target="_blank" rel="noopener noreferrer" onClick={onSeeLive}>
             <span className="live-dot" aria-hidden="true" />
             <Radio size={16} strokeWidth={1.8} aria-hidden="true" />
             {language === "en" ? "See Live" : "లైవ్ చూడండి"}
