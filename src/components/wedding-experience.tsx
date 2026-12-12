@@ -11,6 +11,7 @@ import { SiteFooter } from "@/components/site-footer";
 import { weddingDetails, type Language } from "@/data/wedding";
 import { useAmbientAudio } from "@/hooks/use-ambient-audio";
 import type { CountdownValue } from "@/lib/countdown";
+import { formatWeddingDateTime } from "@/lib/timezone";
 
 interface WeddingExperienceProps {
   initialCountdown: CountdownValue;
@@ -21,22 +22,29 @@ export function WeddingExperience({ initialCountdown }: WeddingExperienceProps) 
   const { isPlaying: musicOn, toggle: toggleMusic, stop: stopMusic } = useAmbientAudio();
 
   const shareInvitation = useCallback(() => {
-    const url = typeof window === "undefined" ? "" : window.location.href.split("#")[0];
+    const shareUrl = "https://surya-shivani-wedding.vsb-07.workers.dev";
+    const est = formatWeddingDateTime(weddingDetails.dateISO, "America/New_York", language);
+    const ist = formatWeddingDateTime(weddingDetails.dateISO, "Asia/Kolkata", language);
+
     const invitation = [
       "శ్రీరస్తు శుభమస్తు",
-      "Surya Weds Shivani",
-      `${weddingDetails.date.en} · Muhurtham at 06:55 PM`,
+      language === "en" ? "Surya Weds Shivani" : "సూర్య & శివాని పెళ్లి ఆహ్వానం",
+      language === "en"
+        ? "With the blessings of our families, we warmly invite you to celebrate the beginning of our forever."
+        : "పెద్దల ఆశీస్సులతో మా కొత్త జీవిత ఆరంభ వేడుకకు మీకు సాదర ఆహ్వానం.",
+      "",
+      `US (EST): ${est.dateFull} · ${est.time} EST`,
+      `India (IST): ${ist.dateFull} · ${ist.time} IST`,
       `${weddingDetails.venue.name}, ${weddingDetails.venue.address}`,
-      url,
-    ]
-      .filter(Boolean)
-      .join("\n");
+      "",
+      shareUrl,
+    ].join("\n");
 
     // Phones get the native share sheet (WhatsApp, SMS, everything);
     // desktops fall back to a pre-filled WhatsApp message.
     if (typeof navigator !== "undefined" && typeof navigator.share === "function") {
       void navigator
-        .share({ title: "Mana Pelli — Surya & Shivani", text: invitation })
+        .share({ title: "Mana Pelli — Surya & Shivani", text: invitation, url: shareUrl })
         .catch((error: unknown) => {
           // A cancelled share sheet must not bounce the guest into WhatsApp.
           if (error instanceof Error && error.name === "AbortError") return;
@@ -45,7 +53,7 @@ export function WeddingExperience({ initialCountdown }: WeddingExperienceProps) 
       return;
     }
     window.open(`https://wa.me/?text=${encodeURIComponent(invitation)}`, "_blank", "noopener,noreferrer");
-  }, []);
+  }, [language]);
 
   // Smooth anchor scrolling that respects the sticky header, and keeps the
   // URL hash clean for sharing (WhatsApp links should never carry #rsvp).

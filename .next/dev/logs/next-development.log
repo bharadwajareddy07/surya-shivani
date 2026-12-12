@@ -1,8 +1,5 @@
-{"timestamp":"00:00:03.842","source":"Server","level":"LOG","message":""}
-{"timestamp":"00:00:26.861","source":"Browser","level":"INFO","message":"Download the React DevTools for a better development experience: https://react.dev/link/react-devtools"}
-{"timestamp":"00:04:38.809","source":"Server","level":"LOG","message":"✓ Compiled in 3.8s"}
-{"timestamp":"00:04:39.627","source":"Browser","level":"INFO","message":"Download the React DevTools for a better development experience: https://react.dev/link/react-devtools"}
-{"timestamp":"00:06:03.510","source":"Browser","level":"INFO","message":"Download the React DevTools for a better development experience: https://react.dev/link/react-devtools"}
-{"timestamp":"00:09:15.772","source":"Server","level":"LOG","message":"✓ Compiled in 291ms"}
-{"timestamp":"00:11:23.325","source":"Server","level":"LOG","message":"✓ Compiled in 183ms"}
-{"timestamp":"00:11:42.053","source":"Server","level":"LOG","message":"✓ Compiled in 170ms"}
+{"timestamp":"00:00:03.614","source":"Server","level":"LOG","message":""}
+{"timestamp":"00:00:05.228","source":"Server","level":"LOG","message":"  Turbopack has seen frequent file updates and is waiting for the filesystem to settle (0.5s elapsed so far; last modified: \"\\\\\\\\?\\\\C:\\\\Users\\\\vsbha\\\\Craft2\\\\node_modules\\\\next\\\\dist\\\\compiled\\\\scheduler\")."}
+{"timestamp":"00:00:07.453","source":"Server","level":"LOG","message":"○ Compiling / ..."}
+{"timestamp":"00:00:10.367","source":"Browser","level":"INFO","message":"Download the React DevTools for a better development experience: https://react.dev/link/react-devtools"}
+{"timestamp":"00:01:00.548","source":"Browser","level":"INFO","message":"Download the React DevTools for a better development experience: https://react.dev/link/react-devtools"}
